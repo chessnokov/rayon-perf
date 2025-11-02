@@ -6,6 +6,19 @@ edition = "2024"
 [dependencies]
 core_affinity = "0.8.3"
 crossbeam-utils = "0.8.21"
+crossbeam-channel = "*"
 num_cpus = "1.17.0"
 parking_lot = "0.12.4"
 rayon = "1.11.0"
+
+[[bin]]
+name = "iterator"
+path = "bin/data_iterator.rs"
+
+[[bin]]
+name = "data"
+path = "bin/data_task.rs"
+
+[[bin]]
+name = "network"
+path = "bin/task_net.rs"
